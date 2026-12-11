@@ -280,6 +280,7 @@ Before submitting your suggestions, please review the [Contribution Guidelines](
 - [KeepRule](https://keeprule.com) - Investment-discipline tool with curated principles from 26 investors and AI prompts for scenario analysis.
 - [GEOScore AI](https://geoscoreai.com/) - Free AI search visibility scanner that checks 11 GEO signals for ChatGPT, Perplexity, and Gemini visibility.
 - [DeepDNA](https://deepdna.ai) - AI-powered DNA analysis platform for personalized health, nutrition, and pharmacogenomic insights from consumer genetic data.
+- [Wombow](https://wombow.com) - Real-time AI gaming companion for Windows and iPhone with an optional floating mascot overlay, custom personality and BYOK voice, free weekly cloud hours, and a built-in local mode that runs on your own GPU with no time limit.
 
 ## Learning resources
 
